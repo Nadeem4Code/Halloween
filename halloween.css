@@ -1,0 +1,101 @@
+@import url('https://fonts.googleapis.com/css2?family=Funnel+Display:wght@300..800&display=swap');
+
+
+* {
+     position: relative;
+ }
+
+html, body {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0px;
+}
+
+body {
+		font-family: "Funnel Display", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    background: #0d0d0d;
+    color: #FFF;
+    overflow: hidden;
+    padding: 0px;
+}
+
+
+#gsapWrapper {
+
+    visibility: hidden;
+    padding: 0px;
+    
+    #gsapBody {
+
+        display: block;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        /* width: 100%; */
+        height: 100vh;
+        @media only screen and ( min-width: 768px ) {
+            padding-left: 25px;
+            padding-right: 25px;
+        }
+        object-fit: contain;
+
+        #poster {
+
+            display: block;
+            display: flex;
+            -webkit-transform-style: preserve-3d;
+            transform-style: preserve-3d;
+            -webkit-perspective: 1000px;
+            perspective: 1000px;
+	        will-change: transform;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+            object-fit: contain;
+            background: hsl(32, 87%, 41%);
+            background: radial-gradient(circle, hsl(32, 85%, 42%) 0, hsl(32, 87%, 41%) 40%, hsla(0, 0%, 0%, 0.4) 80%), hsl(32, 87%, 41%);
+            color: #170c02;
+            overflow: clip;
+            aspect-ratio: 65 / 90;
+            height: 100%;
+
+            @media only screen and ( max-height: 900px ) {
+                max-width: 100vw;
+                max-height: 100vh!important;
+            }
+            @media only screen and ( min-height: 899px ) {
+                width: 100%;
+                max-width: 650px!important;
+            }
+
+            svg {
+
+                position: absolute;
+                overflow: visible;
+							
+								#moonWrapper	 {
+									filter: url(#blur);
+								}
+
+								text.text {
+
+									stroke: none;
+									letter-spacing: 2px;
+									fill: #FFFFFF;
+
+									&#text1 { font-size: 18px; }
+									&#text2 { font-size: 22px; text-transform: uppercase; }
+
+								}
+
+            }
+
+        }
+
+    }
+
+}
